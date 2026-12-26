@@ -155,3 +155,5 @@ Issues and PRs are welcome, especially new grep patterns with a real-world false
 ## License
 
 [MIT](LICENSE)
+
+Made by [Albert Gabor](https://alberyt.xyz/).
